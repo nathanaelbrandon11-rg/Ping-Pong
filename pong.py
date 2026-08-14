@@ -7,15 +7,15 @@ import random
 
 SCREEN_WIDTH = 1000
 SCREEN_HEIGHT = 600
-SCREEN_TITLE = "Retro Pong"
+SCREEN_TITLE = "Pong"
 
 WHITE = arcade.color.WHITE
 BLACK = (20, 20, 20)
 
 BALL_SPEED = 17
-BALL_SIZE = 44
+BALL_SIZE = 54
 
-PADDLE_SPEED = 16
+PADDLE_SPEED = 10
 AI_SPEED = 10
 AI_DIFFICULTY = 1
 
@@ -59,7 +59,7 @@ class Ball(arcade.Sprite):
 
     def __init__(self):
 
-        super().__init__("ball.png")
+        super().__init__("fireball.png")
 
         # Resize image
         self.scale = BALL_SIZE / self.width
@@ -110,7 +110,7 @@ class MenuView(arcade.View):
         self.clear()
 
         arcade.draw_text(
-            "RETRO PONG",
+            "PONG",
             SCREEN_WIDTH / 2,
             500,
             arcade.color.WHITE,
