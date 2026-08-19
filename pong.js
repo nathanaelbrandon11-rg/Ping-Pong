@@ -7,7 +7,7 @@
     const WHITE = '#FFFFFF';
     const BLACK = '#141414';
 
-    const BALL_SPEED = 17;
+    const BALL_SPEED = 10;
     const BALL_SIZE = 54;
     const PADDLE_SPEED = 10;
     const AI_SPEED = 10;
